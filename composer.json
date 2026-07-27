@@ -1,12 +1,10 @@
 {
 	"name": "renolit/reint-file-timestamp",
 	"description": "Timestamp parameter in public file uri",
-	"type": "typo3-cms-extension",
-	"homepage": "https://github.com/Kephson/reint_file_timestamp",
-	"readme": "README.md",
 	"license": [
 		"GPL-2.0-or-later"
 	],
+	"type": "typo3-cms-extension",
 	"keywords": [
 		"TYPO3",
 		"downloads",
@@ -21,6 +19,7 @@
 		"event",
 		"listener"
 	],
+	"readme": "README.md",
 	"authors": [
 		{
 			"name": "Ephraim Härer",
@@ -29,6 +28,7 @@
 			"role": "Developer"
 		}
 	],
+	"homepage": "https://github.com/Kephson/reint_file_timestamp",
 	"support": {
 		"email": "ephraim.haerer@renolit.com",
 		"issues": "https://github.com/Kephson/reint_file_timestamp/issues"
@@ -38,7 +38,7 @@
 		"typo3/cms-core": "^12.4 || ^13.4"
 	},
 	"require-dev": {
-		"ergebnis/composer-normalize": "^2.42"
+		"ergebnis/composer-normalize": "^2.52"
 	},
 	"replace": {
 		"typo3-ter/reint-file-timestamp": "self.version"
@@ -60,10 +60,13 @@
 	},
 	"extra": {
 		"typo3/cms": {
+			"Package": {
+				"providesPackages": {}
+			},
 			"cms-package-dir": "{$vendor-dir}/typo3/cms",
 			"extension-key": "reint_file_timestamp",
+			"version": "4.0.1",
 			"web-dir": ".Build/public"
 		}
 	}
 }
-

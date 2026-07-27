@@ -11,6 +11,12 @@
 ChangeLog
 =========
 
+- **27.07.2026** -> 4.0.1
+
+  - new version for compatibility with TYPO3 13.4
+  - updated documentation
+
+-----------------------------------
 
 - **03.05.2024** -> 4.0.0
 
