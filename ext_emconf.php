@@ -12,13 +12,12 @@
 $EM_CONF[$_EXTKEY] = [
     'title' => 'Timestamp parameter in public file uri',
     'description' => 'Adds a parameter with the timestamp of last change to all public file uri to prevent browser from caching the file after update.',
-    'version' => '4.0.1',
+    'version' => '5.0.0',
     'category' => 'misc',
     'state' => 'stable',
     'constraints' => [
         'depends' => [
-            'typo3' => '12.4.0-13.4.99',
-            'extensionmanager' => '12.4.0-13.4.99',
+            'typo3' => '14.3.0-14.3.99',
         ],
         'conflicts' => [],
         'suggests' => [],

@@ -34,8 +34,8 @@
 		"issues": "https://github.com/Kephson/reint_file_timestamp/issues"
 	},
 	"require": {
-		"php": "^8.1",
-		"typo3/cms-core": "^12.4 || ^13.4"
+		"php": "^8.2",
+		"typo3/cms-core": "^14.3"
 	},
 	"require-dev": {
 		"ergebnis/composer-normalize": "^2.52"
@@ -65,7 +65,7 @@
 			},
 			"cms-package-dir": "{$vendor-dir}/typo3/cms",
 			"extension-key": "reint_file_timestamp",
-			"version": "4.0.1",
+			"version": "5.0.0",
 			"web-dir": ".Build/public"
 		}
 	}
