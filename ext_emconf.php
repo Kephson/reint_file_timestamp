@@ -25,5 +25,10 @@ $EM_CONF[$_EXTKEY] = [
     'author' => 'Ephraim Härer',
     'author_email' => 'ephraim.haerer@renolit.com',
     'author_company' => 'RENOLIT SE',
+    'autoload' => [
+        'psr-4' => [
+            'RENOLIT\\ReintFileTimestamp\\' => 'Classes',
+        ],
+    ],
 ];
 

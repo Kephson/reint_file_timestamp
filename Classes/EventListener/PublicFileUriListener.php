@@ -47,14 +47,14 @@ class PublicFileUriListener
      *
      * @var string
      */
-    protected $extKey = 'reint_file_timestamp';
+    protected string $extKey = 'reint_file_timestamp';
 
     /**
      * settings in extension configuration
      *
      * @var array
      */
-    protected $emSettings;
+    protected array $emSettings;
 
     /**
      * @param GeneratePublicUrlForResourceEvent $event
@@ -102,7 +102,7 @@ class PublicFileUriListener
      * @param File $resourceObject
      * @return array
      */
-    protected function getFileData($resourceObject): array
+    protected function getFileData(File $resourceObject): array
     {
         return [
             'identifier' => $resourceObject->getIdentifier(),
@@ -117,7 +117,7 @@ class PublicFileUriListener
      * @param string $publicUrl
      * @return string|null
      */
-    protected function generateNewPublicUri($fileTypesString, $fileData, $publicUrl)
+    protected function generateNewPublicUri(string $fileTypesString, array $fileData, string $publicUrl): ?string
     {
         $newPublicUrl = '';
         if (!empty($fileTypesString)) {
@@ -136,10 +136,10 @@ class PublicFileUriListener
      * @param array $fileData
      * @return string|null
      */
-    protected function manipulatePublicUri($publicUrl, $fileData)
+    protected function manipulatePublicUri(string $publicUrl, array $fileData): ?string
     {
         if (!empty($publicUrl) && !empty($fileData['modDate'])) {
-            if (strpos($publicUrl, '?') === false) {
+            if (!str_contains($publicUrl, '?')) {
                 return $publicUrl . '?v=' . $fileData['modDate'];
             } else {
                 return $publicUrl . '&v=' . $fileData['modDate'];
